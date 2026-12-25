@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    # Wait a day before proposing a new release. Security fixes are not delayed.
+    cooldown:
+      default-days: 1
+    groups:
+      actions:
+        patterns: ["*"]
