@@ -13,22 +13,16 @@
   <a href="mailto:hi@bayar.dev"><img alt="Email" src="https://img.shields.io/badge/hi@bayar.dev-email-3fb950?style=flat-square&logo=maildotru&logoColor=white&labelColor=0d1117"></a>
 </p>
 
-I'm **Bayar**, the solo founder of [**bayar.dev**](https://bayar.dev). I build AI infrastructure in public: the layer between your users and the model. The terminal on the homepage is a real streaming endpoint, and every number on the site is measured.
+I'm **Bayar**, a founder and student developer building [**bayar.dev**](https://bayar.dev). My focus is AI infrastructure, agent memory, developer tooling, and thoughtful product design. The homepage runs a live streaming AI terminal, with published performance measurements and a development log.
 
-```ts
-const bayar = {
-  building: "bayar.dev — a live streaming AI terminal, built in public",
-  stage:    "early, bootstrapped, shipping",
-  shipped:  ["streaming chat on Claude Haiku 5.5", "per-IP rate limiting",
-             "request validation", "hourly benchmarks, raw data public",
-             "a one-prompt homepage with a tide under it"],
-  now:      "recall: knowledge base, Kafka event stream into MongoDB Atlas, metrics, agent + MCP",
-  next:     ["provider failover", "PII guard", "semantic cache", "private VPC / BYOK"],
-  later:    "founders access: tools for people who support the work",
-  daily:    "CachyOS + niri (Dux Shell), WezTerm + zsh, way too many terminals",
-  based:    "Walnut Creek, CA",
-};
-```
+### Current focus
+
+- **bayar.dev** — live AI streaming, request validation, rate limiting and public benchmarks.
+- **recall** — a searchable personal knowledge base for people and coding agents, with hybrid search, session memory, metrics and MCP integration.
+- **Developer workflows** — reusable pull-request reviews with GitHub Actions.
+- **Product experiments** — small, focused applications, including starfall-arcade.
+
+The work is early, bootstrapped and actively evolving. [Projects](https://bayar.dev/projects) · [Development log](https://bayar.dev/log)
 
 ### What a request looks like on bayar.dev
 
@@ -79,14 +73,16 @@ const bayar = {
   <img alt="niri" src="https://img.shields.io/badge/niri-6E56CF?style=for-the-badge&logo=wayland&logoColor=white">
 </p>
 
-### Public work
+### Selected work
 
 | Project | What it is |
 | --- | --- |
-| [**recall**](https://bayar.dev/projects#recall) | A personal knowledge base searched by meaning: Voyage embeddings, Atlas vector search, a Kafka event stream, and an MCP server. Private repo |
-| [**command-center**](https://bayar.dev/projects#command-center) | A private start page for running bayar.dev, read from Airtable with zero runtime dependencies. Private repo |
-| [**tailscale-policy**](https://bayar.dev/projects#tailscale-policy) | My tailnet rules as GitOps: tested on every PR, applied on merge, signed in with GitHub OIDC. Private repo |
-| [**starfall-arcade**](https://github.com/namchinbayar/starfall-arcade) | A tiny cosmic browser game: private S3 behind CloudFront, deployed with AWS CDK |
-| [**@bayardotdev**](https://github.com/bayardotdev) | The bayar.dev organization |
+| [**recall**](https://github.com/namchinbayar/recall) | Personal knowledge base and agent memory: hybrid search, reranking, session notes, metrics and MCP. Public source. |
+| [**kiro-workflows**](https://github.com/namchinbayar/kiro-workflows) | Reusable GitHub Actions workflow for automated, review-only pull request feedback. |
+| [**starfall-arcade**](https://github.com/namchinbayar/starfall-arcade) | A small browser game written in HTML, CSS and JavaScript, deployed with AWS CDK. |
+| [**More projects**](https://bayar.dev/projects) | Project notes, experiments and the wider portfolio. |
+
+[bayar.dev organization](https://github.com/bayardotdev)
+
 
 <sub>ORCID <a href="https://orcid.org/0009-0001-5896-7447">0009-0001-5896-7447</a> · commits signed with SSH via 1Password</sub>
