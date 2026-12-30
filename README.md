@@ -36,10 +36,10 @@ The work is early, bootstrapped and actively evolving. [Projects](https://bayar.
 <!-- BENCH:START -->
 <p>
   <a href="https://bayar.dev/benchmarks">
-  <img alt="TTFT p50: 662 ms" src="https://img.shields.io/badge/TTFT%20p50-662%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
+  <img alt="TTFT p50: 629 ms" src="https://img.shields.io/badge/TTFT%20p50-629%20ms-7ee7ff?style=flat-square&labelColor=0d1117">
   <img alt="output p50: 210 tok/s" src="https://img.shields.io/badge/output%20p50-210%20tok%2Fs-a78bfa?style=flat-square&labelColor=0d1117">
   <img alt="success: 100%" src="https://img.shields.io/badge/success-100%25-3fb950?style=flat-square&labelColor=0d1117">
-  <img alt="samples: 132" src="https://img.shields.io/badge/samples-132-8b949e?style=flat-square&labelColor=0d1117">
+  <img alt="samples: 116" src="https://img.shields.io/badge/samples-116-8b949e?style=flat-square&labelColor=0d1117">
   </a>
 </p>
 
